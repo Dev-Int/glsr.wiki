@@ -2,7 +2,7 @@
 [ en ] - [ [WikiStartFr fr] ]
 
 ## Official Links
-* [Browse sources](source:)
+* [Browse sources](http://github.com/GLSR/glsr)
 * [Report a bug](http://sourceforge.net/apps/trac/glsr/newticket)
 * [Check the status of future versions](http://sourceforge.net/apps/trac/glsr/roadmap)
 * [Follow the daily developments](http://sourceforge.net/apps/trac/glsr/timeline)
