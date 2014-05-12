@@ -11,7 +11,7 @@ You want to learn to use GLSR, it's on [GLSR wikisite](http://glsr.developpement
 
 ### Configuration
 
-* [Configuration](http://glsr.developpement-interessant.com/wiki/doku.php?id=engestock:config)]
+* [Configuration](http://glsr.developpement-interessant.com/wiki/doku.php?id=engestock:config)
   * First use
     * Suppliers
     * Articles
