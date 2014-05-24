@@ -1,22 +1,22 @@
 # Welcome in Wiki GLSR
 
 ## User Manual
-You want to learn to use GLSR, it's on [GLSR wikisite](http://glsr.developpement-interessant.com/wiki)
+You can see this wiki in french in [GLSR wikisite](http://glsr.developpement-interessant.com/wiki)
 
 ### Installation
-* Installation
-  * Prerequisites
-  * Server
-  * Application
+* [[Installation|Installation]]
+  * [[Prerequisites|Prerequisites]]
+  * [[Server|Server]]
+  * [[Application|Application]]
 
 ### Configuration
 
-* [Configuration](http://glsr.developpement-interessant.com/wiki/doku.php?id=engestock:config)
-  * First use
-    * Suppliers
-    * Articles
-    * Inventories
+* [[Configuration|Configuration]]
+  * [[First use|First use]]
+    * [[Suppliers|Suppliers]]
+    * [[Articles|Articles]]
+    * [[Inventories|Inventories]]
 
 ### Use
-* [GeStock](http://glsr.developpement-interessant.com/wiki/doku.php?id=en:gestock)
-* [GesCaisse](http://glsr.developpement-interessant.com/wiki/doku.php?id=en:gescaisse)
+* [[GeStock|Gestock]]
+* [[GesCaisse|Gescaisse]]
