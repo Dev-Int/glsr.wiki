@@ -5,7 +5,7 @@ It's the part of module **[[Gestock|Gestock]]** where you manage Articles.
 ## You can : 
 * **Create** new Articles ; 
 * **Edit** to **Update** an Articles ; 
-* **Delete** an Articles - Attention with link to a [[Suppliers|GeStock-Supplier]] or [[Orders|GeStock-Orders]] (@todo | create exception). 
+* **Delete** an Articles - Attention with link to a [[Suppliers|GeStock-Suppliers]] or [[Orders|GeStock-Orders]] (@todo | create exception). 
 
 ## Description: 
 
