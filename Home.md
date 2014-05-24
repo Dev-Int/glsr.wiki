@@ -12,10 +12,10 @@ You can see this wiki in french in [GLSR wikisite](http://glsr.developpement-int
 ### Configuration
 
 * [[Configuration|Configuration]]
-  * [[First use|First use]]
-    * [[Suppliers|Suppliers]]
-    * [[Articles|Articles]]
-    * [[Inventories|Inventories]]
+  * First use
+    * [[Suppliers|Gestock-Suppliers]]
+    * [[Articles|Gestock-Articles]]
+    * [[Inventories|Gestock-Inventory]]
 
 ### Use
 * [[GeStock|Gestock]]
