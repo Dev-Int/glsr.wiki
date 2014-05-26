@@ -48,6 +48,6 @@ You can for each category:
 
 Yet lots of works in perspective...
 
-The project interest You ? So do like me, become contributor.
+The project interest You ? So do like me, [become contributor](https://connect.sensiolabs.com/api/projects/ca90c215-74f5-49f9-9c22-5dd2230bfcb2/contributors).
 
 To continue, I purpose You see more details about the module [[GesCaisse|GesCaisse]].
