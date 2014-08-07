@@ -1,5 +1,4 @@
 # Suppliers
-===========
 
 It's the part of module **[[Gestock|Gestock]]** where you manage suppliers.
 
