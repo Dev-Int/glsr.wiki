@@ -6,7 +6,7 @@ It's the part of module **[[Gestock|Gestock]]** where you manage suppliers.
 
 * **Create** new Suppliers ; 
 * **Edit** a Supplier ; 
-* **Delete** a Supplier - you must link the [[Articles|Gestock-Articles]] of this supplier to another suppliers before remove it (@todo #21 | Create Exception);
+* **Delete** a Supplier - you must link the [[Articles|Gestock-Articles]] of this supplier to another suppliers before remove it (@todo #21  | Create Exception);
 * Edit the list of [[Articles|Gestock-Articles]] of this supplier.
 
 ## Description: 
