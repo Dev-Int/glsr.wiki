@@ -1,7 +1,7 @@
 # Welcome in Wiki GLSR
 
 ## User Manual
-You can see this wiki in french in [GLSR wikisite](http://glsr.developpement-interessant.com/wiki)
+You can see this wiki in french in [GLSR wikisite](http://www.glsr.fr/wiki)
 
 ### Installation
 * [[Installation|Installation]]
