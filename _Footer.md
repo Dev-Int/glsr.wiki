@@ -1,1 +1,1 @@
-Glsr is develop by [Dev-Int](http://glsr.developpement-interessant.com/)
+Glsr is develop by [Dev-Int](http://www.glsr.fr/)
